@@ -23,9 +23,9 @@ source ~/.bashrc   # ou ~/.zshrc
 ## 🚀 Uso
 
 ```bash
-convert https://www.youtube.com/watch?v=dQw4w9WgXcQ
-convert https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT
-convert https://soundcloud.com/artista/nome-da-musica
+conv https://www.youtube.com/watch?v=dQw4w9WgXcQ
+conve https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT
+conv https://soundcloud.com/artista/nome-da-musica
 ```
 
 Os arquivos **.mp3** e **.wav** são salvos em:
@@ -40,12 +40,8 @@ Os arquivos **.mp3** e **.wav** são salvos em:
 |------------|-----------|------------------------|
 | **yt-dlp** | Baixa áudio do YouTube e SoundCloud | ✅ Sim |
 | **spotdl** | Baixa músicas do Spotify | ✅ Sim (sob demanda) |
-| **ffmpeg** | Converte para MP3/WAV | ❌ Manual |
+| **ffmpeg** | Converte para MP3/WAV | ✅ Sim  |
 
-### Instalar ffmpeg manualmente:
-- **Windows**: [ffmpeg.org/download.html](https://ffmpeg.org/download.html) → extraia e adicione `bin/` ao PATH
-- **macOS**: `brew install ffmpeg`
-- **Linux**: `sudo apt install ffmpeg`
 
 ---
 
